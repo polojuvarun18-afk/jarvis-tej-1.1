@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#02070b">
+<title>JARVIS.TEJ 1.1</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="fx-grid"></div><div class="fx-orb orb-a"></div><div class="fx-orb orb-b"></div>
+<header class="topbar">
+  <button class="icon-btn" onclick="go('home')" aria-label="menu">☰</button>
+  <div class="brand"><div class="brand-dot">◉</div><div><strong>JARVIS<span>.TEJ</span></strong><small>YOUR AI ASSISTANT · YOUR CAMPUS PARTNER</small></div></div>
+  <button class="icon-btn bell" onclick="openNotifications()">♧<i>3</i></button>
+</header>
+
+<main id="view"></main>
+
+<nav class="bottom-nav">
+ <button data-nav="home" class="active" onclick="go('home')"><span>⌂</span><small>Home</small></button>
+ <button data-nav="college" onclick="go('college')"><span>♜</span><small>College</small></button>
+ <button data-nav="health" onclick="go('health')"><span>♡</span><small>Health</small></button>
+ <button data-nav="ai" onclick="go('ai')"><span>✥</span><small>AI Hub</small></button>
+ <button data-nav="profile" onclick="go('profile')"><span>◎</span><small>Profile</small></button>
+</nav>
+
+<div id="toast" class="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
